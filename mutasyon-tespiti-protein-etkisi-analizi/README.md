@@ -22,7 +22,7 @@ Referans ve örnek **kodlayan DNA dizilerini** karşılaştıran, mutasyonları 
 Python 3.10 veya üstü gerekir (3.11 ve 3.13 ile denenmiştir).
 
 ```bash
-git clone https://github.com/KULLANICI_ADI/mutasyon-tespiti-protein-etkisi-analizi.git
+git clone https://github.com/kevser-klmn/mutasyon-tespiti-protein-etkisi-analizi.git
 cd mutasyon-tespiti-protein-etkisi-analizi
 pip install -r requirements.txt
 ```
