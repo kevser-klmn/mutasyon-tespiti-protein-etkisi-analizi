@@ -1,0 +1,6 @@
+biopython
+numpy
+streamlit
+plotly
+pyarrow<26
+pytest
