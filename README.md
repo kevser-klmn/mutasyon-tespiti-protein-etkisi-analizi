@@ -3,8 +3,6 @@
 
 Referans ve örnek **kodlayan DNA dizilerini** karşılaştıran, mutasyonları bulup sınıflandıran ve bunların **protein dizisi üzerindeki etkisini** gösteren etkileşimli bir biyoinformatik aracıdır. Biyoinformatiğe Giriş dersi dönem projesi (Kulvar A: Mühendislik ve Yazılım Geliştirme) kapsamında geliştirilmiştir.
 
-> English version: `mutation-detection-protein-impact-analysis` deposu.
-
 ![Orak hücre örneği](docs/screenshots/01-sickle-cell.png)
 
 ## Özellikler
